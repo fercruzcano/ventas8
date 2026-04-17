@@ -1,0 +1,4 @@
+base de datos en xampp: venta_act
+
+usu : admin
+pass : admin
